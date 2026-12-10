@@ -1,0 +1,4 @@
+repeat use (1, 2, 50.0)
+outside cohort (0, 2, 0.0)
+feedback only (0, 1, 0.0)
+no baseline None
