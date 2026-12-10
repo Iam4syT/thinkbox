@@ -1,0 +1,4 @@
+owned ready
+overshared hold
+unknown membership review
+no owner review
