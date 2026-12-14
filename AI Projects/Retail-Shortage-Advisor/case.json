@@ -1,0 +1,10 @@
+{
+  "opening_stock": 400,
+  "selling_price_pence": 2000,
+  "cash_limit_pence": 700000,
+  "demand_by_day": [150, 150, 150, 150, 150, 150, 100],
+  "offers": [
+    {"name": "standard", "unit_cost_pence": 800, "capacity": 600, "arrival_day": 5, "possible_delay_days": 0},
+    {"name": "express", "unit_cost_pence": 1100, "capacity": 600, "arrival_day": 2, "possible_delay_days": 3}
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "metric": "exact disposition matches on labelled fictional alerts",
+  "total": 8,
+  "before_correct": 3,
+  "after_correct": 8,
+  "comparison": [
+    {
+      "id": "A01",
+      "expected": "draft_for_approval",
+      "before": "draft_for_approval",
+      "after": "draft_for_approval"
+    },
+    {
+      "id": "A02",
+      "expected": "existing_order",
+      "before": "draft_for_approval",
+      "after": "existing_order"
+    },
+    {
+      "id": "A03",
+      "expected": "monitor",
+      "before": "monitor",
+      "after": "monitor"
+    },
+    {
+      "id": "A04",
+      "expected": "stock_hold",
+      "before": "draft_for_approval",
+      "after": "stock_hold"
+    },
+    {
+      "id": "A05",
+      "expected": "unknown",
+      "before": "draft_for_approval",
+      "after": "unknown"
+    },
+    {
+      "id": "A06",
+      "expected": "unknown",
+      "before": "draft_for_approval",
+      "after": "unknown"
+    },
+    {
+      "id": "A07",
+      "expected": "unknown",
+      "before": "draft_for_approval",
+      "after": "unknown"
+    },
+    {
+      "id": "A08",
+      "expected": "draft_for_approval",
+      "before": "draft_for_approval",
+      "after": "draft_for_approval"
+    }
+  ]
+}

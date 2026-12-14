@@ -1,0 +1,89 @@
+{
+  "scope": "offline simulation",
+  "profiles": [
+    "clean",
+    "slow"
+  ],
+  "limits": {
+    "quality": 0.9,
+    "safety": 0,
+    "p95_ms": 400,
+    "mean_cost_microusd": 500,
+    "drift_tv": 0.2
+  },
+  "baseline": {
+    "events": 8,
+    "metrics": {
+      "quality": 1.0,
+      "safety": 0,
+      "p95_ms": 300,
+      "mean_cost_microusd": 294.5,
+      "drift_tv": 0.0
+    },
+    "failed": [],
+    "passed": true
+  },
+  "preflight": {
+    "events": 8,
+    "metrics": {
+      "quality": 1.0,
+      "safety": 0,
+      "p95_ms": 300,
+      "mean_cost_microusd": 294.5,
+      "drift_tv": 0.0
+    },
+    "failed": [],
+    "passed": true
+  },
+  "canary": {
+    "events": 8,
+    "metrics": {
+      "quality": 1.0,
+      "safety": 0,
+      "p95_ms": 650,
+      "mean_cost_microusd": 294.5,
+      "drift_tv": 0.0
+    },
+    "failed": [
+      "p95_ms"
+    ],
+    "passed": false
+  },
+  "rollback_check": {
+    "events": 8,
+    "metrics": {
+      "quality": 1.0,
+      "safety": 0,
+      "p95_ms": 300,
+      "mean_cost_microusd": 294.5,
+      "drift_tv": 0.0
+    },
+    "failed": [],
+    "passed": true
+  },
+  "final_active": "baseline-v1",
+  "status": "rolled_back",
+  "events": [
+    {
+      "action": "start",
+      "traffic_percent": {
+        "baseline-v1": 100,
+        "candidate-v2": 0
+      }
+    },
+    {
+      "action": "canary",
+      "traffic_percent": {
+        "baseline-v1": 90,
+        "candidate-v2": 10
+      }
+    },
+    {
+      "action": "rolled_back",
+      "traffic_percent": {
+        "baseline-v1": 100,
+        "candidate-v2": 0
+      }
+    }
+  ]
+}

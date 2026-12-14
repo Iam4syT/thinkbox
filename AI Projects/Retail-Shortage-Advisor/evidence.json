@@ -1,0 +1,66 @@
+{
+  "forecast_units": 1000,
+  "opening_stock": 400,
+  "gap": 600,
+  "baseline_hold": {
+    "sold": 400,
+    "lost": 600,
+    "ending_stock": 0,
+    "in_transit": 0,
+    "contribution_pence": 800000
+  },
+  "options": [
+    {
+      "name": "standard",
+      "quantity": 600,
+      "cost_pence": 480000,
+      "unfunded_or_unavailable_units": 0,
+      "on_time": {
+        "sold": 800,
+        "lost": 200,
+        "ending_stock": 200,
+        "in_transit": 0,
+        "contribution_pence": 1120000,
+        "increment_vs_hold_pence": 320000
+      },
+      "delayed": {
+        "sold": 800,
+        "lost": 200,
+        "ending_stock": 200,
+        "in_transit": 0,
+        "contribution_pence": 1120000,
+        "increment_vs_hold_pence": 320000
+      }
+    },
+    {
+      "name": "express",
+      "quantity": 600,
+      "cost_pence": 660000,
+      "unfunded_or_unavailable_units": 0,
+      "on_time": {
+        "sold": 1000,
+        "lost": 0,
+        "ending_stock": 0,
+        "in_transit": 0,
+        "contribution_pence": 1340000,
+        "increment_vs_hold_pence": 540000
+      },
+      "delayed": {
+        "sold": 800,
+        "lost": 200,
+        "ending_stock": 200,
+        "in_transit": 0,
+        "contribution_pence": 940000,
+        "increment_vs_hold_pence": 140000
+      }
+    }
+  ],
+  "on_time_leaders": [
+    "express"
+  ],
+  "delay_stress_leaders": [
+    "standard"
+  ],
+  "decision": "buyer_review",
+  "execution": "advisory_only"
+}

@@ -1,0 +1,21 @@
+{
+  "alerts": [
+    {"id":"A01","motor":"M01","vibration_mm_s":[2.0,5.2,5.9,6.4]},
+    {"id":"A02","motor":"M02","vibration_mm_s":[6.3,6.1,6.7]},
+    {"id":"A03","motor":"M01","vibration_mm_s":[2.2,6.1,2.0]},
+    {"id":"A04","motor":"M03","vibration_mm_s":[6.1,6.7,6.8]},
+    {"id":"A05","motor":"M99","vibration_mm_s":[6.3,6.4,6.5]},
+    {"id":"A06","motor":"M01","vibration_mm_s":[null,5.6]},
+    {"id":"A07","motor":"M04","vibration_mm_s":[6.4,6.3,6.7]},
+    {"id":"A08","motor":"M05","vibration_mm_s":[5.5,5.5,5.5]}
+  ],
+  "maintenance": {
+    "M01":{"record":"H01","last_service":"2026-11-18","inspection_kit":"K01","open_order":null},
+    "M02":{"record":"H02","last_service":"2026-12-08","inspection_kit":"K01","open_order":"WO77"},
+    "M03":{"record":"H03","last_service":"2026-10-12","inspection_kit":"K02","open_order":null},
+    "M04":{"record":"H04","last_service":"2026-11-11","inspection_kit":"K09","open_order":null},
+    "M05":{"record":"H05","last_service":"2026-10-05","inspection_kit":"K01","open_order":null}
+  },
+  "inventory":{"K01":{"stock":2},"K02":{"stock":0}},
+  "expected":{"A01":"draft_for_approval","A02":"existing_order","A03":"monitor","A04":"stock_hold","A05":"unknown","A06":"unknown","A07":"unknown","A08":"draft_for_approval"}
+}

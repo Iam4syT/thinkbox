@@ -1,0 +1,172 @@
+[
+  {
+    "alert": "A01",
+    "motor": "M01",
+    "draft": {
+      "id": "DRAFT-A01",
+      "request": "Review motor condition and decide whether an inspection is warranted",
+      "status": "pending_human_approval",
+      "approver_role": "maintenance supervisor",
+      "kit_reference": "K01"
+    },
+    "evidence": {
+      "samples_mm_s": [
+        2.0,
+        5.2,
+        5.9,
+        6.4
+      ],
+      "maintenance": {
+        "record": "H01",
+        "last_service": "2026-11-18",
+        "inspection_kit": "K01",
+        "open_order": null
+      },
+      "inventory": {
+        "kit": "K01",
+        "stock": 2
+      }
+    },
+    "state": "draft_for_approval",
+    "reason": "Persistent alert with linked records and an available kit"
+  },
+  {
+    "alert": "A02",
+    "motor": "M02",
+    "draft": null,
+    "evidence": {
+      "samples_mm_s": [
+        6.3,
+        6.1,
+        6.7
+      ],
+      "maintenance": {
+        "record": "H02",
+        "last_service": "2026-12-08",
+        "inspection_kit": "K01",
+        "open_order": "WO77"
+      }
+    },
+    "state": "existing_order",
+    "reason": "Route evidence to the existing order for human review"
+  },
+  {
+    "alert": "A03",
+    "motor": "M01",
+    "draft": null,
+    "evidence": {
+      "samples_mm_s": [
+        2.2,
+        6.1,
+        2.0
+      ]
+    },
+    "state": "monitor",
+    "reason": "Three successive elevated readings were absent"
+  },
+  {
+    "alert": "A04",
+    "motor": "M03",
+    "draft": null,
+    "evidence": {
+      "samples_mm_s": [
+        6.1,
+        6.7,
+        6.8
+      ],
+      "maintenance": {
+        "record": "H03",
+        "last_service": "2026-10-12",
+        "inspection_kit": "K02",
+        "open_order": null
+      },
+      "inventory": {
+        "kit": "K02",
+        "stock": 0
+      }
+    },
+    "state": "stock_hold",
+    "reason": "Ask the planner to review kit availability"
+  },
+  {
+    "alert": "A05",
+    "motor": "M99",
+    "draft": null,
+    "evidence": {
+      "samples_mm_s": [
+        6.3,
+        6.4,
+        6.5
+      ]
+    },
+    "state": "unknown",
+    "reason": "Incomplete maintenance history"
+  },
+  {
+    "alert": "A06",
+    "motor": "M01",
+    "draft": null,
+    "evidence": {
+      "samples_mm_s": [
+        null,
+        5.6
+      ]
+    },
+    "state": "unknown",
+    "reason": "Three recent readings required"
+  },
+  {
+    "alert": "A07",
+    "motor": "M04",
+    "draft": null,
+    "evidence": {
+      "samples_mm_s": [
+        6.4,
+        6.3,
+        6.7
+      ],
+      "maintenance": {
+        "record": "H04",
+        "last_service": "2026-11-11",
+        "inspection_kit": "K09",
+        "open_order": null
+      },
+      "inventory": {
+        "kit": "K09",
+        "stock": null
+      }
+    },
+    "state": "unknown",
+    "reason": "Kit stock unverified"
+  },
+  {
+    "alert": "A08",
+    "motor": "M05",
+    "draft": {
+      "id": "DRAFT-A08",
+      "request": "Review motor condition and decide whether an inspection is warranted",
+      "status": "pending_human_approval",
+      "approver_role": "maintenance supervisor",
+      "kit_reference": "K01"
+    },
+    "evidence": {
+      "samples_mm_s": [
+        5.5,
+        5.5,
+        5.5
+      ],
+      "maintenance": {
+        "record": "H05",
+        "last_service": "2026-10-05",
+        "inspection_kit": "K01",
+        "open_order": null
+      },
+      "inventory": {
+        "kit": "K01",
+        "stock": 2
+      }
+    },
+    "state": "draft_for_approval",
+    "reason": "Persistent alert with linked records and an available kit"
+  }
+]

@@ -186,6 +186,42 @@
       "deps": "",
       "proof": "evidence/sample-output.json",
       "note": "Eight behavioural checks; inspect normal and failure paths. No measured time or hiring benefit."
+    },
+    {
+      "path": "AI Projects/Predictive-Maintenance-Triage",
+      "title": "Maintenance alert review",
+      "problem": "Which alerts justify a draft?",
+      "cap": "Deterministic Python simulation with fictional inputs",
+      "source": "triage.py",
+      "limit": "Eight labelled alerts. No failure prediction.",
+      "run": "python3 triage.py\npython3 -m unittest discover -s tests -v",
+      "deps": "",
+      "proof": "evidence/comparison.json",
+      "note": "Inspect the saved JSON and rerun the tests before changing the fixture."
+    },
+    {
+      "path": "AI Projects/Retail-Shortage-Advisor",
+      "title": "Retail shortage review",
+      "problem": "Which quote stands up to a delay?",
+      "cap": "Deterministic Python simulation with fictional inputs",
+      "source": "advisor.py",
+      "limit": "Two offers and one demand curve. No order placed.",
+      "run": "python3 advisor.py case.json\npython3 -m unittest -v",
+      "deps": "",
+      "proof": "evidence.json",
+      "note": "Inspect the saved JSON and rerun the tests before changing the fixture."
+    },
+    {
+      "path": "AI Projects/Agent-Release-Sandbox",
+      "title": "Release rehearsal",
+      "problem": "Can a bad canary be reversed?",
+      "cap": "Deterministic Python simulation with fictional inputs",
+      "source": "release.py",
+      "limit": "Offline traffic and metrics. No infrastructure deployed.",
+      "run": "python3 release.py\npython3 -m unittest -v",
+      "deps": "",
+      "proof": "rollback-example.json",
+      "note": "Inspect the saved JSON and rerun the tests before changing the fixture."
     }
   ]
 }

@@ -5,6 +5,9 @@ import subprocess
 import sys
 ROOT = Path(__file__).resolve().parents[1]
 CASES = [
+ ("AI Projects/Predictive-Maintenance-Triage", ["-m", "unittest", "discover", "-s", "tests", "-v"]),
+ ("AI Projects/Retail-Shortage-Advisor", ["-m", "unittest", "-v"]),
+ ("AI Projects/Agent-Release-Sandbox", ["-m", "unittest", "-v"]),
  ("Modern Workplace Solutions/Enterprise-Copilot-Governance-Ops", ["-m","unittest","discover","-s","tests","-v"]),
  ("Modern Workplace Solutions/Enterprise-Copilot-Governance-Ops", ["evaluate.py"]),
  ("Modern Workplace Solutions/Enterprise-Copilot-Governance-Ops", ["main.py"]),
