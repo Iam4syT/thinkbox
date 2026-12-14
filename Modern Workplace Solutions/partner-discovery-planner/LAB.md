@@ -10,7 +10,7 @@ Pax8's Modern Workplace role asks for discovery, demos and business-value explan
  customer consultation;  Microsoft ecosystem knowledge;  simple explanation;  cloud-solution design gap;  commercial value;  sales collaboration;  demos/workshops;  outcomes;  scalable partner practice. The tool aids reasoning; it does not prove extensive commercial experience.
 
 ## D Evidence gap
-Build on reported support-led option advice and demos, the recorded experience. Practise a complete written discovery-to-pilot recommendation, assumptions and evaluation. New code execution is assisted project evidence. No production capability upgrade follows from passing tests.
+Build on reported support-led option advice and demos, the recorded experience. Practise a complete written discovery-to-pilot recommendation, assumptions and evaluation. New code execution is existing project evidence. No production capability upgrade follows from passing tests.
 
 ## E Recurring use
 A consultant can repeat the worksheet for every qualified customer opportunity and revisit it at each pilot review. Missing baseline, licence assumptions and permission ownership are recurring questions. Target value is more reviewable recommendations; no actual saving or sales conversion has been measured.
@@ -90,7 +90,7 @@ Repeat the invalid-input and unknown/readiness exercises above without overwriti
 The documented normal run matches expected outputs; invalid inputs fail visibly; unknowns require review; calculations or policy decisions match the manual baseline; no private data or credentials appear; a peer can explain the limitation. Local tests verify the limited scenario only. Candidate delivery, native integration, customer satisfaction and return on investment remain untested until evidenced separately.
 
 ## K Portfolio artefacts
-Retain README, this full LAB, source, fictional input, tests, actual evaluation, architecture notes, two-minute demo script and dated change record. Keep private application/claim maps outside the public package. Record the repository revision and runtime with each run. Do not describe assisted implementation as independent personal execution.
+Retain README, this full LAB, source, fictional input, tests, actual evaluation, architecture notes, two-minute demo script and dated change record. Keep private application/claim maps outside the public package. Record the repository revision and runtime with each run. Do not describe supplied implementation as independent personal execution.
 
 ## L Interview story
 Explain the customer problem and constraints first. Show how you chose the simplest design, which assumption the failure exposed, how you checked the correction and what remains unknown. Describe intended business value separately from measured results. Practise answering why a full AI solution or licence upgrade was not automatically recommended.

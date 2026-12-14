@@ -17,13 +17,7 @@ The AI integration is built on Microsft's Semantic Kernel chat completion functi
 ---
 # 💡 Backstory
 
-One evening, while reviewing the mounting energy bills for our family home and small business. Despite turning off lights, shifting usage to off-peak hours, and installing basic monitoring, costs kept climbing. It became clear that, much like with money, it's the small, continuous expenses that silently add up.
-
-This realization sparked an idea: to measure and analyze energy consumption on a granular, second-by-second basis. This wouldn't just be about tracking usage; it would be about finding and highlighting those "little expenses" that were draining our wallets.
-
-Around the same time, I completed my Microsoft AI engineering certification. I saw an opportunity to integrate what I'd learned into this project, using AI to not only collect data but also to identify patterns and suggest actionable, personalized solutions for reducing energy consumption.
-
-What started as a personal quest to help my family became the foundation for this tool. I hope it helps you and your family gain control over your energy usage and, in turn, your bills.
+Small, continuous loads can be hard to spot on a monthly electricity bill. This project explores how detailed consumption readings can reveal patterns and help households and small businesses decide where to investigate energy use.
 
 ---
 
@@ -152,6 +146,6 @@ Developed by **\[4syT Labs]**
 ---
 
 ## 📧 Contact
-Created and maintained by **Bunamin Adams (4syt Integrated Solution)**  
+Maintained by **Bunamin Adams (4syT Integrated Solutions)**
 - 🌐 [think4syt.com](https://think4syt.com)  
 - ✉️ [bunamin@think4syt.com] 

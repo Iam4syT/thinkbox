@@ -19,7 +19,7 @@ This document outlines operational actions required when the `aurora-tenant-guar
 1. Log in to the [Microsoft Intune Admin Center](https://intune.microsoft.com).
 2. Navigate to **Devices > Compliance Policies**.
 3. Locate the policy matching the platform version (e.g., Windows 10 Baseline).
-4. Review the **Properties** configuration against our `Base-M365-DesiredState.json` template.
+4. Review the **Properties** configuration against the `Base-M365-DesiredState.json` template.
 5. Correct the drifted metric (e.g., change *Require Antivirus* from *Not Configured* to *Require*).
 6. Save and select **Sync Fleet** to enforce settings immediately.
 

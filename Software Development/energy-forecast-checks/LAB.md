@@ -2,7 +2,7 @@
 
 ## Outcome
 
-Produce a repeatable local check with explicit expected outputs and failure recovery. Status: assistant-built and locally tested; Bunamin’s independent run remains pending.
+Produce a repeatable local check with explicit expected outputs and failure recovery. Status: supplied and locally tested; Bunamin’s independent run remains pending.
 
 ## Company context
 
@@ -128,9 +128,9 @@ Starting state: Happy path and both failure cases were run.
 
 Action: Create evidence/my-run.md with your own date, Python version, commands, outputs, interpretation and one design decision. Explain why the test tail was kept out of training.
 
-Expected result: A personal reproduction record distinguishes your work from assistant-supplied code.
+Expected result: A personal reproduction record distinguishes your work from supplied code.
 
-Verification: Keep original data, changed fixture, test log and output together. Do not copy assistant results as your own run.
+Verification: Keep original data, changed fixture, test log and output together. Do not copy recorded results as your own run.
 
 Recovery: If any step was not run, label it pending. Avoid time-saving, energy-saving or commercial-performance claims.
 
@@ -152,7 +152,7 @@ Eight tests pass; original output has 8/4 chronological split and MAE 5/0; negat
 
 ## Evidence and interview story
 
-Keep README, source, fixtures, tests, architecture, actual run output, break/fix notes and a short demo. Explain the problem, limits, design, personal changes, failed case, recovery and intended value. Assistant testing proves this supplied implementation only; Bunamin must reproduce and explain it before making a personal completion claim.
+Keep README, source, fixtures, tests, architecture, actual run output, break/fix notes and a short demo. Explain the problem, limits, design, personal changes, failed case, recovery and intended value. Automated testing proves this supplied implementation only; Bunamin must reproduce and explain it before making a personal completion claim.
 
 ## Conditional career wording
 

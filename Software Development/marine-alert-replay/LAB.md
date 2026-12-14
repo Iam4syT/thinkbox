@@ -2,7 +2,7 @@
 
 ## Outcome
 
-Produce a repeatable local check with explicit expected outputs and failure recovery. Status: assistant-built and locally tested; Bunamin’s independent run remains pending.
+Produce a repeatable local check with explicit expected outputs and failure recovery. Status: supplied and locally tested; Bunamin’s independent run remains pending.
 
 ## Company context
 
@@ -152,7 +152,7 @@ Eight tests pass; all five pristine replay cases match; one normal recommendatio
 
 ## Evidence and interview story
 
-Keep README, source, fixtures, tests, architecture, actual run output, break/fix notes and a short demo. Explain the problem, limits, design, personal changes, failed case, recovery and intended value. Assistant testing proves this supplied implementation only; Bunamin must reproduce and explain it before making a personal completion claim.
+Keep README, source, fixtures, tests, architecture, actual run output, break/fix notes and a short demo. Explain the problem, limits, design, personal changes, failed case, recovery and intended value. Automated testing proves this supplied implementation only; Bunamin must reproduce and explain it before making a personal completion claim.
 
 ## Conditional career wording
 

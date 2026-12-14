@@ -4,13 +4,13 @@
 Turn a model-evaluation record into an explainable hold or await human review result. A successful local check never deploys a model or authorises a network change.
 
 ## B Sourced need and scenario limits
-The public advert includes AI testing, technical planning, governance and security. A review before an AI-assisted network change is a plausible recurring use, not an inspected client process. Client identity and actual regulatory controls are unknown. Source https://www.techrecruitmentspecialists.uk/job/13/detail/ checked 2 November 2026. No claim that three client developments or an internal stack were verified.
+The public advert includes AI testing, technical planning, governance and security. A review before a supplied network change is a plausible recurring use, not an inspected client process. Client identity and actual regulatory controls are unknown. Source https://www.techrecruitmentspecialists.uk/job/13/detail/ checked 2 November 2026. No claim that three client developments or an internal stack were verified.
 
 ## C Requirement mapping
 Targets R02 interface-contract thinking, R06 cloud/data handover concepts, R07 evaluation checks, R08 documentation and R09 governance. Exercises Python, analysis, privacy awareness and human oversight. JSON file exchange simulates an interface; no real telecom/cloud connector is implemented.
 
 ## D Gap and contribution
-Academic model work supplies the context; operational gates, auditable evidence and a safe failure mode need practice. This is assisted local implementation, not Bunamin's independently observed work or production governance. A privacy_review flag is a supplied assertion, not proof of legal review. Exact regulations and jurisdiction must be established separately with the employer.
+Academic model work supplies the context; operational gates, auditable evidence and a safe failure mode need practice. This is a local implementation, not Bunamin's independently observed work or production governance. A privacy_review flag is a supplied assertion, not proof of legal review. Exact regulations and jurisdiction must be established separately with the employer.
 
 ## E Repeated use and simpler baseline
 An engineer could run checks for every candidate model and review changed input evidence. The simpler baseline is a fixed checklist with numeric rules; it is sufficient here. No LLM is used because an ambiguous generated decision would weaken a clear safety boundary. Measure missed invalid releases on unseen cases; no time or financial saving has been measured.
@@ -68,7 +68,7 @@ Keep source, two fixtures, tests, documentation, source receipt and output logs 
 Describe how model evidence crosses a system boundary, why missing information stops progression, how baseline/error/privacy/rollback conditions are explained and why the output still needs a person. Show a failure and the resulting reasons. Explain the gap between a local rule engine and a real controlled deployment service.
 
 ## M Conditional wording
-After personal completion only: Reviewed and extended a local model-evidence contract with baseline, privacy and rollback checks, documenting a rejected failure case and human-review boundary. Use wording that reflects your actual assisted contribution. This lab is excluded from the current CV and no LinkedIn post is sent.
+After personal completion only: Reviewed and extended a local model-evidence contract with baseline, privacy and rollback checks, documenting a rejected failure case and human-review boundary. Use wording that reflects your actual documented contribution. This lab is excluded from the current CV and no LinkedIn post is sent.
 
 ## N Next extension
 Design an authenticated batch/API contract with a real evidence store, signed approvals, access controls, audit retention and rollback testing. Use a separately approved sandbox and budget. A provider service and legal compliance review are not implemented by these local flags. Add generative explanations only if they improve an evaluated task without controlling approvals.

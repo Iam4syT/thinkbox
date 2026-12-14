@@ -4,4 +4,4 @@ A forecast API needs to reject invalid readings before using a model. A determin
 
 A synthetic JSON request reaches a Python handler shaped for AWS Lambda. It returns an HTTP-style status and a JSON body. No model or AWS service is invoked.
 
-Run python3 -B check.py in this folder. See LAB.md for the exercise and EVALUATION.md for scope. Codex implemented and tested this offline demonstration.
+Run python3 -B check.py in this folder. See LAB.md for the exercise and EVALUATION.md for scope. The demonstration was tested offline.

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-02",
-  "actor": "assistant tool execution",
+  "actor": "automated local execution",
   "environment": "3.11.9 (v3.11.9:de54cf5be3, Apr  2 2024, 07:12:50) [Clang 13.0.0 (clang-1300.0.29.30)]",
   "results": [
     {

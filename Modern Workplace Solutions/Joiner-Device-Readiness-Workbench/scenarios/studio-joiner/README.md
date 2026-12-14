@@ -1,5 +1,5 @@
 # Joiner Readiness
-Independent synthetic support lab, built with AI assistance. Python standard library only, no network calls or live changes.
+Independent synthetic support lab, built. Python standard library only, no network calls or live changes.
 
 ## Quick start
 Run from this folder: `python3 scripts/check.py templates/ready.json`

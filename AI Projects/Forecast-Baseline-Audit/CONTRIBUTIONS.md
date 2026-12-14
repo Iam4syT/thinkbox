@@ -1,1 +1,1 @@
-AI-assisted implementation and fixture testing. Independent operator reproduction has not been established.
+Local implementation and fixture testing. Independent operator reproduction has not been established.

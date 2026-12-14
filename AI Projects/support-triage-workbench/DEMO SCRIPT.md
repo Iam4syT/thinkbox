@@ -4,4 +4,4 @@
 3. Show one fault/rejection case from LAB.md; explain the expected result before running.
 4. Run python -m unittest discover -s tests -v and show actual evidence.
 5. Explain what the output does not establish and the next human/provider test.
-Use dummy data only. Do not describe Codex's run as your independent work.
+Use dummy data only. Do not describe the recorded run as your independent work.

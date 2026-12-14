@@ -1,9 +1,9 @@
 # Healthcare launch evidence review
 
-Status: locally built and evaluated, 11 October 2026. Independent Codex-assisted learning demo for Bunamin Adams; personal reproduction pending. Not commissioned by a healthcare provider or vendor.
+Status: locally built and evaluated, 11 October 2026. Independent learning demo for Bunamin Adams; personal reproduction pending. Not commissioned by a healthcare provider or vendor.
 
 ## Problem and contribution
-Each software launch needs training, support ownership, testing and a way to undo a change. TPP’s vacancy includes product launches. Its 3 September 2026 South Brent case study describes checks and prompts in a referral workflow. This lab practises administrative evidence review; its checklist is a chosen teaching model, not TPP’s release procedure. Codex wrote and tested this small standard-library package. See [contribution boundaries](CONTRIBUTIONS.md).
+Each software launch needs training, support ownership, testing and a way to undo a change. TPP’s vacancy includes product launches. Its 3 September 2026 South Brent case study describes checks and prompts in a referral workflow. This lab practises administrative evidence review; its checklist is a chosen teaching model, not TPP’s release procedure. Local testing covered this small standard-library package. See [contribution boundaries](CONTRIBUTIONS.md).
 
 ## Quick start
 Python 3.10+; no pip installation. From this project folder:

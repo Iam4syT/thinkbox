@@ -1,7 +1,7 @@
 # Legal document and meeting support lab
 
 ## A Outcome and present state
-Create a small support queue and troubleshooting record for a document-access fault, meeting fault, VPN fault and printer request. The local routing tool is built and assistant-tested. Real Teams, Zoom, legal applications, printer, AV and VPN steps are unrun. No rule automatically closes a ticket or changes a service.
+Create a small support queue and troubleshooting record for a document-access fault, meeting fault, VPN fault and printer request. The local routing tool is built and locally tested. Real Teams, Zoom, legal applications, printer, AV and VPN steps are unrun. No rule automatically closes a ticket or changes a service.
 
 ## B Company problem and C Job mapping
 A purpose-led law firm asks its analyst to support legal document workflows, meeting rooms, remote access, vendors and agreed service times. Hypothesis: a clear fault record and retest checklist could help colleagues continue their work and help specialists receive useful evidence. The firm has not confirmed a specific incident, document system, VPN product, printer model or response target. The lab uses ordinary Office/SharePoint and Teams as practice; these do not prove support for an in-house legal application.
@@ -57,7 +57,7 @@ The free local part needs Python 3.10 or later and a text editor. Online practic
 28. Prepare a 60-second demo: one ordinary ticket, the security-priority conflict, a failed check, repaired output and the unrun boundary. Include README, scripts, tests, evaluation and your own contribution note. No client content goes to GitHub.
 
 ## L Interview story M Conditional wording and N Extension
-Explain the request, time/confidentiality constraints, simple rules, failure, diagnosis, retest, user update and handoff. Current assistant-built tests are separate from The learner's own operational ability.
+Explain the request, time/confidentiality constraints, simple rules, failure, diagnosis, retest, user update and handoff. Current supplied tests are separate from The learner's own operational ability.
 Use only after personal completion and evidence: “Built and evaluated a synthetic support queue and [exact completed platform] troubleshooting lab, testing safe escalation and user retesting before closure.” Never describe it as production legal IT support. Optional extension: read-only export from a permitted ITSM sandbox and compare routing with a service owner's labels. An AI summary could be evaluated later on synthetic tickets against this rules baseline, with no access approvals or automatic closure.
 
 ## Checked technical sources

@@ -21,4 +21,4 @@ Manual review is the baseline; AI adds no clear value to this bounded rule check
 
 [Lab](LAB.md) · [Evaluation](EVALUATION.md) · [Architecture](docs/architecture.md) · [Demo](DEMO%20SCRIPT.md) · [Contribution](CONTRIBUTIONS.md)
 
-Code and documentation are AI-assisted portfolio material maintained by Bunamin Adams. His independent rebuild and personal task/test contribution require separate evidence. No commissioned work or professional deployment is implied. See the repository root licence.
+Code and documentation are local portfolio material maintained by Bunamin Adams. His independent rebuild and personal task/test contribution require separate evidence. No commissioned work or professional deployment is implied. See the repository root licence.

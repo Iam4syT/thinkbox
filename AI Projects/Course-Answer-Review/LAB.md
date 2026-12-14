@@ -18,4 +18,4 @@ You need Python 3 and the two supplied files, solution.py and check.py. Use a lo
 
 6. Close the terminal. If you made a temporary copy, remove that copy only. No cloud resources were created.
 
-Observed result: 6 course answer checks passed. Codex ran these synthetic checks. Independent learner reproduction is pending.
+Observed result: 6 course answer checks passed. Independent learner reproduction is pending.

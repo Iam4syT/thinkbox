@@ -1,6 +1,6 @@
 # Healthcare support case review
 ## A Outcome and state
-Turn synthetic support cases into a review list and a recurring-category report, while keeping safety concerns and missing evidence visible. Codex-built local scaffold; evaluation performed separately below. Bunamin’s personal reproduction is pending. No live system steps have been run.
+Turn synthetic support cases into a review list and a recurring-category report, while keeping safety concerns and missing evidence visible. Existing local scaffold; evaluation performed separately below. Bunamin’s personal reproduction is pending. No live system steps have been run.
 ## B Company context
 TPP’s advert connects customer issues, analysis and user feedback. The proposed repeated case-review task is an inference from those duties, not a known TPP internal process. SystmOne is the healthcare product context; this tool has no access to it.
 Public sources checked 11 October 2026: https://tpp-careers.com/roles/service-analyst/ and https://tpp-uk.com/products/. Launch context also uses the 3 September 2026 case study https://tpp-uk.com/news/using-systmone-protocol-automation-to-cut-referral-errors/.
@@ -36,7 +36,7 @@ Step 6 is the deliberate fault. Step 7 is a separate completeness correction. Ne
 ## J Acceptance and evaluation
 Eight behaviour checks must pass, counts must match the manual baseline, duplicates/unknown categories must be rejected, safety escalation must survive the correction, and closed cases without evidence must be flagged. Human judgement sets actual urgency and resolution. Compare to the manual baseline before discussing usefulness. Record test count, fixture count, runtime and failures in EVALUATION.md. Rules tested on tiny synthetic samples cannot establish general accuracy, clinical safety or hiring success.
 ## K Evidence to retain
-Source, sample CSV, both reports, actual test output, architecture explanation, this guide, a handover note and a personal demo recording if later made. READMEs and evidence files must credit Codex. Screenshots/video have not been produced by this run. No private application material in public copies.
+Source, sample CSV, both reports, actual test output, architecture explanation, this guide, a handover note and a personal demo recording if later made. READMEs and evidence files must preserve the repository acknowledgement. Screenshots/video have not been produced by this run. No private application material in public copies.
 ## L Interview story
 Explain the need for consistent case evidence, why clear rules were sufficient, a missing-evidence and duplicate-ID failure, the checks used, and the limit that the report cannot diagnose or repair SystmOne. Useful operational value is a hypothesis until real supervised use. Say who authored and ran the scaffold. Add your own decisions and tests only after you have performed and explained them.
 ## M Conditional CV and LinkedIn wording

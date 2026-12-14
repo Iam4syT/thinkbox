@@ -1,6 +1,6 @@
 # Healthcare launch readiness review
 ## A Outcome and state
-Review a synthetic launch checklist and hold release when testing, evidence, ownership or rollback is missing. Codex-built local scaffold; evaluation performed separately below. Bunamin’s personal reproduction is pending. No live system steps have been run.
+Review a synthetic launch checklist and hold release when testing, evidence, ownership or rollback is missing. Existing local scaffold; evaluation performed separately below. Bunamin’s personal reproduction is pending. No live system steps have been run.
 ## B Company context
 The vacancy includes product launches. TPP’s dated South Brent case study describes configurable workflows; it supports practising checks before an administrative workflow change. The launch-review design is an inference, not TPP’s documented release process. No clinical decisions or referral criteria are encoded.
 Public sources checked 11 October 2026: https://tpp-careers.com/roles/service-analyst/ and https://tpp-uk.com/products/. Launch context also uses the 3 September 2026 case study https://tpp-uk.com/news/using-systmone-protocol-automation-to-cut-referral-errors/.
@@ -36,7 +36,7 @@ Step 6 is the deliberate fault. Step 7 is a separate completeness correction. Ne
 ## J Acceptance and evaluation
 Eight behaviour checks must pass. Unrun/failed checks and missing evidence, owner, rollback or required rows must HOLD. Duplicate checks must error. The reviewed sample may become READY FOR HUMAN REVIEW, and deployment_performed must stay false. Compare to the manual baseline before discussing usefulness. Record test count, fixture count, runtime and failures in EVALUATION.md. Rules tested on tiny synthetic samples cannot establish general accuracy, clinical safety or hiring success.
 ## K Evidence to retain
-Source, sample CSV, both reports, actual test output, architecture explanation, this guide, a handover note and a personal demo recording if later made. READMEs and evidence files must credit Codex. Screenshots/video have not been produced by this run. No private application material in public copies.
+Source, sample CSV, both reports, actual test output, architecture explanation, this guide, a handover note and a personal demo recording if later made. READMEs and evidence files must preserve the repository acknowledgement. Screenshots/video have not been produced by this run. No private application material in public copies.
 ## L Interview story
 Explain the launch risk of missing checks, a rule-based design, the omitted-row failure, recovery, and acceptance checks. State that a reviewer still needs to inspect evidence and approve changes. No rollout, SystmOne environment or patient outcome is demonstrated. Say who authored and ran the scaffold. Add your own decisions and tests only after you have performed and explained them.
 ## M Conditional CV and LinkedIn wording

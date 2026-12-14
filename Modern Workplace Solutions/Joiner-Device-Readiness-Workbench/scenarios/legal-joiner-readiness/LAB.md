@@ -1,7 +1,7 @@
 # Joiner device readiness lab
 
 ## A Outcome and present state
-Build a repeatable check for a new colleague's account, Windows laptop and Android work profile before handover. The local CSV checker is built and assistant-tested. All Windows, phone, tenant, imaging and user handover steps below are unrun. A ready CSV row is a simulation, not proof that a device works. The learner must reproduce and explain the work before adding it to his own evidence.
+Build a repeatable check for a new colleague's account, Windows laptop and Android work profile before handover. The local CSV checker is built and locally tested. All Windows, phone, tenant, imaging and user handover steps below are unrun. A ready CSV row is a simulation, not proof that a device works. The learner must reproduce and explain the work before adding it to his own evidence.
 
 ## B Company problem and research basis
 A purpose-led law firm asks its service desk to prepare joiner accounts and hardware, enrol phones in Intune and keep asset records. Its October 2026 specification describes a 13-person IT team with infrastructure, applications, service desk and training colleagues. Hypothesis: one shared readiness record could help these people spot missing checks before a new colleague starts. This is an independent learning scenario, not commissioned work or a claim about the firm's actual process.
@@ -49,14 +49,14 @@ Test accounts: lab.alex and lab.jordan, using the tenant's own test domain. Synt
 ## I Failure practice and J Acceptance
 22. Remove only the test user's lab enrolment scope membership before trying a second disposable Windows device. Expected: automatic enrolment may fail or not run; collect actual observations. Restore membership and repeat the approved enrolment path. Verify the Intune record after repair. Do not remove an already enrolled device expecting that alone to unenrol it.
 23. Keep one simulated handover field as no even when other fields pass. Expected: HOLD. This proves human handover cannot be inferred from a technical check. Have a second person compare the record with actual evidence before changing it to yes.
-24. Acceptance: all eight offline tests pass; expected three-row output matches; incomplete schema fails safely; no live changes are performed by code. Online acceptance additionally needs actual account/MFA/device/compliance/app/asset/handover evidence. Record exactly which checks ran. No physical or tenant acceptance is asserted by the current assistant run.
+24. Acceptance: all eight offline tests pass; expected three-row output matches; incomplete schema fails safely; no live changes are performed by code. Online acceptance additionally needs actual account/MFA/device/compliance/app/asset/handover evidence. Record exactly which checks ran. No physical or tenant acceptance is asserted by the current local run.
 
 ## Cleanup and evidence
 25. Keep redacted outputs and a diagram, not passwords or real serials. Remove the test work profile through its supported management app or device settings only after the owner confirms no needed work data remains. For Windows, follow the lab owner's unenrolment and account-removal process; removal can affect access and data. Do not wipe or delete a device from a shared tenant without separate approval.
 26. Remove test-only policy assignments and restore the enrolment setting recorded in step 12. Remove test accounts/licences/groups after preserving permitted evidence and confirming they are no longer needed. Verify the original admin still signs in. Record every cleanup action and remaining item. Offline cleanup: delete only your disposable exercise copies, retaining original samples.
 
 ## K Portfolio and L Interview story
-Keep README, architecture, scripts, data, tests, dated logs, failure/fix screenshots and a 60-second demo. Explain the recurring need, scope, design, missing-MFA failure, safe repair, checks and limits. Current contribution is Codex-assisted source and tests; The learner's independent run is pending. Do not suggest A purpose-led law firm used or commissioned the project.
+Keep README, architecture, scripts, data, tests, dated logs, failure/fix screenshots and a 60-second demo. Explain the recurring need, scope, design, missing-MFA failure, safe repair, checks and limits. Current contribution is provided source and tests. The learner's independent run is pending. Do not suggest A purpose-led law firm used or commissioned the project.
 
 ## M Wording only after personal completion and N Extension
 Use only after completing and evidencing the relevant steps: “Built and tested a lab checklist for joiner account and device readiness, using synthetic records and [exact platforms actually tested] to flag incomplete handovers.” Do not use the bracketed wording before replacing it with actual evidence. Optional next step: read-only Graph export with approved least-privilege access; compare real export fields against the manual record before any automation. No AI or write permission is required for the present slice.

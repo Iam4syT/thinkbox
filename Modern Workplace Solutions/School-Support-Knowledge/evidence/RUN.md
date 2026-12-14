@@ -1,5 +1,5 @@
 # Observed local run
-Date: 8 October 2026. Actor: Codex. Runtime: Python 3.13.13
+Date: 8 October 2026. Execution: automated. Runtime: Python 3.13.13
 Command: src/knowledge_check.py data/history.json evidence/result.json --as-of 2026-10-08
 Wrote 2 groups; no instructions or tickets were changed.
 

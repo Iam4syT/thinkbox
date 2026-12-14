@@ -113,7 +113,7 @@ Offline: delete only this project's `outputs/`, temporary learner fixture and ca
 
 ## L. Interview narrative
 
-Use only after your run: “I wanted a repeatable way to investigate workplace device readiness. I separated stale evidence from failure and kept recommendations as hypotheses. I tested the offline checks, then [only if true] enrolled one isolated Windows device, compared policy status with endpoint behaviour and repaired a deliberately wrong detection rule. The useful result was an explainable handover. I have not tested this in a production estate.” Be ready to explain configuration versus compliance, enrolment versus Entra join, and why user impact must be checked before closure.
+After a personal run, explain how the checks distinguish stale evidence from failure. Describe device enrolment and policy comparisons only if actually performed.
 
 ## M. Conditional future CV wording and N. extension
 

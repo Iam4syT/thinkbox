@@ -1,6 +1,6 @@
 # Incident queue review
 A desk agent needs to see which requests need attention first. This lab turns five dummy software requests into a sorted review list. It flags a possible major incident for a person to assess. It never declares an incident or contacts a user.
-Independent learning demo for education software support. Built and fixture-tested with Codex; personal reproduction pending. No commissioned client work or live integration.
+Independent learning demo for education software support. Built and fixture-tested; personal reproduction pending. No commissioned client work or live integration.
 ## Quick start
 From this folder, with Python 3.11+:
 ```sh

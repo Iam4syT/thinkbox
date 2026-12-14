@@ -1,6 +1,6 @@
 # Network KPI forecast
 
-A synthetic local learning scenario within Forecast-Release-Gate. Maintained by Bunamin Adams with AI-assisted implementation. Personal explanation, code change and independent rerun remain to record. No employer commission, live integration or business result.
+A synthetic local learning scenario within Forecast-Release-Gate. Maintained by Bunamin Adams with local implementation. Personal explanation, code change and independent rerun remain to record. No employer commission, live integration or business result.
 
 Run from this scenario folder: python3 -B main.py, then python3 -B main.py --drift 20, then python3 -B -m unittest discover -s tests -v. No third-party packages or credentials. Read LAB.md for full setup, checks, recovery and cleanup; EVALUATION.md for actual results. docs/architecture.md describes the trust boundary.
 

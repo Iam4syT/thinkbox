@@ -1,6 +1,6 @@
 # Evaluation
 
-30 September 2026. Assistant-executed offline synthetic evaluation, Python 3.12.14, macOS arm64. Source hashes and exact environment are in [evidence/evaluation.json](evidence/evaluation.json). Bunamin has not independently completed or explained this lab.
+30 September 2026. Automated offline synthetic evaluation, Python 3.12.14, macOS arm64. Source hashes and exact environment are in [evidence/evaluation.json](evidence/evaluation.json). Bunamin has not independently completed or explained this lab.
 
 Baseline: inspect the supplied fields and apply the same documented decision rules manually. No human timing or error-rate comparison was run. Target: the report follows the defined safety/evidence gates and rejects invalid inputs.
 

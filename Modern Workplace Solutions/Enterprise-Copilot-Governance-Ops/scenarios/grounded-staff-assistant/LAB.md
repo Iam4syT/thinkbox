@@ -28,7 +28,7 @@ Use fabricated staff information only. Do not use claimant, customer, pupil, hea
 Keep README, LAB, code, test output, a simple architecture note, one normal run and one failure run. Add a short screen recording when personally reproduced. Record the source version, Python version, date, exact command, result and who performed it. Keep tokens and real account identifiers out of screenshots, logs and commits.
 
 ## L. Interview explanation
-Explain the recurring user problem, the boundary you chose and why. Show the baseline, one design decision, a failure you diagnosed, the test that proved the local fix and what remains untested. Distinguish your own changes from an assisted implementation. Explain that synthetic test results do not establish real user impact or production readiness.
+Explain the recurring user problem, the boundary you chose and why. Show the baseline, one design decision, a failure you diagnosed, the test that proved the local fix and what remains untested. Distinguish your own changes from a supplied implementation. Explain that synthetic test results do not establish real user impact or production readiness.
 
 ## H. Granular build and practice
 1. Start with this scenario folder open in your terminal. Run `python3 --version`. Expect 3.11 or later. If Python is missing, install it from the official Python distribution before continuing. On Windows, use `py -3` in place of `python3` where required.

@@ -10,7 +10,7 @@ OpenAI's IT Support Specialist advert includes repeatable device workflows and s
 managed Mac gap, device tools, repeatable workflows and stock/repair handover. This is process practice; it cannot prove independent professional delivery.
 
 ## D Gap and personal evidence
-Build on Microsoft software support, case ownership and documentation. Managed macOS and physical repair remain explicit gaps. Intune support does not establish Jamf. Assistant implementation/tests remain separate from candidate practice.
+Build on Microsoft software support, case ownership and documentation. Managed macOS and physical repair remain explicit gaps. Intune support does not establish Jamf. Supplied implementation/tests remain separate from candidate practice.
 
 ## E Recurring value
 A support engineer repeats this workflow at each joiner, return or repair handover. It makes missing evidence visible. Reduced incidents/time saved are targets only, with no workplace baseline or measured improvement.

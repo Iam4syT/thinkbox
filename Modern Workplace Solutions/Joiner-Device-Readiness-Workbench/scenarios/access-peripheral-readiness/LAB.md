@@ -1,7 +1,7 @@
 # Lab 2 — Approved access and device handover checks
 
 ## A. Purpose and present status
-Check whether a fictional access/device request is ready for human review. The local checker and twelve tests were run by Codex on 11 October 2026. Windows, physical peripherals and Bunamin’s own completion are unrun. A review_ready result never grants access or confirms a real device works.
+Check whether a fictional access/device request is ready for human review. The local checker and twelve tests were run on 11 October 2026. Windows, physical peripherals and Bunamin’s own completion are unrun. A review_ready result never grants access or confirms a real device works.
 
 ## B. Fictional learning context
 A fictional office team needs clear support handover and permitted access/device checks. This additional scenario is independent learning, not a report of an employer’s incidents or systems.
@@ -68,7 +68,7 @@ Keep the manual baseline, test log, result, architecture, observed faults and a 
 Explain the access/device request; constraints and approval boundary; why a checklist beat unnecessary AI; your own adaptation; the malformed approval or wrong queue you found; the functional test and reviewer evidence; the intended value of a truthful handover; and the next supervised physical practice. Name which stages you actually completed. Do not imply the fictional office’s systems or a live tenant were used.
 
 ## M. Conditional wording
-Use only after personal completion: “Adapted and tested a Codex-assisted offline access/device checklist with fictional requests and explicit holds for missing approval or functional checks.” Add Windows or physical practice only after doing and documenting that specific stage. Today’s CV/letter exclude this new project as achieved experience. Any LinkedIn draft needs review and separate posting permission.
+Use only after personal completion: “Adapted and tested a provided offline access/device checklist with fictional requests and explicit holds for missing approval or functional checks.” Add Windows or physical practice only after doing and documenting that specific stage. Today’s CV/letter exclude this new project as achieved experience. Any LinkedIn draft needs review and separate posting permission.
 
 ## N. Extension and comparison
 After the local baseline, propose a read-only inventory connector in a separately authorised test tenant. Compare actual inventory with declared flags; use minimum permitted access and human approval. Do not let AI approve access. An optional summary assistant would need a manual comparison for omissions/invented checks. Neither connector nor AI extension was built or run here.

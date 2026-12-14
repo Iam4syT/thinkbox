@@ -117,10 +117,9 @@ Merge revision: f7e4f633d9e8635463ad634712f2bc45dcb04de5
 
 Scope: AFRIST Modern Workplace OS local development process.
 Source revision before edits: `c90e9f314b41594879cf35e3be214404003908be`.
-Environment: Codex desktop, macOS, project working directory; host-supplied
+Environment: macOS, project working directory; host-supplied
 workspace-write access, restricted network access and automatic escalation review.
-Checks used the bundled Python runtime at
-`/Users/4syt/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3`.
+Checks used the bundled Python 3 runtime.
 This records the supplied session controls, not an independent sandbox audit.
 
 ### Starting evidence and applied work

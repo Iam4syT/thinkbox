@@ -10,7 +10,7 @@ Pax8 announced managed-intelligence services on 8 June 2026 and limited early ac
  Microsoft ecosystem knowledge;  engaging explanation;  design judgement;  business value;  AI curiosity;  trusted advice;  workshops;  security/productivity awareness;  cross-function handover. The project practices an early design conversation, not extensive customer architecture delivery.
 
 ## D Evidence gap
-Build on professional support guidance, scoped own-tenant demonstrations the recorded experience and support-led solution demos the recorded experience. Practise distinguishing permission risk, licensing and outcome evaluation. This assisted local scenario is separate from Bunamin's own prior Copilot-governance concept/review, the recorded experience. No commercial AI production claim is created.
+Build on professional support guidance, scoped own-tenant demonstrations the recorded experience and support-led solution demos the recorded experience. Practise distinguishing permission risk, licensing and outcome evaluation. This supplied local scenario is separate from Bunamin's own prior Copilot-governance concept/review, the recorded experience. No commercial AI production claim is created.
 
 ## E Recurring use
 Run the checklist at each customer pilot and after material access or use-case changes. The repeated question is whether the planned demo is bounded and reviewable. Target is fewer unexamined assumptions; no measured reduction, security guarantee or client adoption is established.
@@ -95,7 +95,7 @@ Repeat the invalid-input and unknown/readiness exercises above without overwriti
 The documented normal run matches expected outputs; invalid inputs fail visibly; unknowns require review; calculations or policy decisions match the manual baseline; no private data or credentials appear; a peer can explain the limitation. Local tests verify the limited scenario only. Candidate delivery, native integration, customer satisfaction and return on investment remain untested until evidenced separately.
 
 ## K Portfolio artefacts
-Retain README, this full LAB, source, fictional input, tests, actual evaluation, architecture notes, two-minute demo script and dated change record. Keep private application/claim maps outside the public package. Record the repository revision and runtime with each run. Do not describe assisted implementation as independent personal execution.
+Retain README, this full LAB, source, fictional input, tests, actual evaluation, architecture notes, two-minute demo script and dated change record. Keep private application/claim maps outside the public package. Record the repository revision and runtime with each run. Do not describe supplied implementation as independent personal execution.
 
 ## L Interview story
 Explain the customer problem and constraints first. Show how you chose the simplest design, which assumption the failure exposed, how you checked the correction and what remains unknown. Describe intended business value separately from measured results. Practise answering why a full AI solution or licence upgrade was not automatically recommended.

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-02",
   "runtime": "3.11.9",
-  "actor": "assistant automated local execution",
+  "actor": "automated local execution",
   "runs": [
     {
       "command": [

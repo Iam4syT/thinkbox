@@ -6,7 +6,7 @@
   "remote_main_verified_at_source_release": "05d6a56413a093188b30b919b8524cee6492ae04",
   "project_url": "https://github.com/Iam4syT/thinkbox/tree/main/Modern%20Workplace%20Solutions/endpoint-readiness-workbench",
   "scope": "offline synthetic learning scaffold",
-  "executor": "assistant",
+  "executor": "automated local execution",
   "learner_independent_completion": "pending",
   "tenant_api_ai": "unrun",
   "real_business_outcome": "unestablished"

@@ -49,7 +49,7 @@ Keep source/cards/tests, actual outputs, dummy meeting notes, reviewed card, san
 ## L–N. Interview, conditional wording and extension
 After personally performing it, explain the collaboration need, limited equipment, selected baseline, actual audio/camera fault, own checks, remote validation and remaining room/tenant limits. The value is a testable repeatable readiness process, not a claimed reduction in workplace meeting failures.
 Conditional CV wording: “Tested a two-device Teams meeting workflow in a lab, verified audio/video and screen sharing, and documented reversible fault recovery.” Add searchable guide/SharePoint/AI work only for the branch actually completed and evidenced. State assistance when used.
-Optional extension: an approved, permission-aware knowledge assistant with source-cited responses and human escalation. Production would need real identity enforcement, content ownership, access tests, monitoring, retention and operational sign-off. No commercial AI capability follows from this guide or an assistant-generated script.
+Optional extension: an approved, permission-aware knowledge assistant with source-cited responses and human escalation. Production would need real identity enforcement, content ownership, access tests, monitoring, retention and operational sign-off. No commercial AI capability follows from this guide or a supplied script.
 Current status: complete guide, synthetic local lookup component; actual meeting, peripheral, SharePoint and AI steps unrun; the learner's independent reproduction pending. Recorded tests concern only the local component.
 
 

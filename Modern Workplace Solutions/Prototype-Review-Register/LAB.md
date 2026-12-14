@@ -12,4 +12,4 @@ Show purpose, intended users, logic, data class, benefit, named owner, support r
 ## What to practise next
 A language model could draft a short explanation from approved information. The rule-based version is the baseline because the decision must be reproducible. No AI call, tenant write or business saving was measured. With an approved practice tenant, map the fields to a Microsoft List, restrict who can edit reviews and test access with two test identities. That extension has not been run. Remove trial.json when finished. Keep the original fixture for the next learner.
 ## Evidence and interview use
-Describe the decision, the input you changed, the observed result and the effect of a missing check. Only after a personal rerun, use wording such as “I tested a synthetic review workflow and documented its failure cases.” Keep the results local until any real data and access rules are approved.
+Describe the decision, the input you changed, the observed result and the effect of a missing check. Document failure cases after a personal rerun. Keep the results local until any real data and access rules are approved.

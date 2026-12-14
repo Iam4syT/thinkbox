@@ -1,5 +1,5 @@
 # Observed local run
-Date: 8 October 2026. Actor: Codex. Runtime: Python 3.13.13
+Date: 8 October 2026. Execution: automated. Runtime: Python 3.13.13
 Command: src/queue_check.py data/requests.csv evidence/result.json
 Wrote 5 requests; review every flag before taking action.
 

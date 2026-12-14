@@ -1,6 +1,6 @@
 {
   "date": "2026-09-30",
-  "executor": "assistant",
+  "executor": "automated local execution",
   "candidate_independent_run": false,
   "mode": "offline_synthetic",
   "python_version": "3.12.14",

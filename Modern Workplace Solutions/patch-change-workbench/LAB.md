@@ -121,7 +121,7 @@ Offline: remove the temporary learner fixture and generated `outputs/` after sav
 
 ## L. Interview narrative
 
-After your own run: “I separated patch approval from installation and verification. My synthetic queue kept unknown risks open and stopped wider rollout when an app check failed. I tested the rules, including a missing recheck and version comparison. [Only if completed: I then tested one device through a scoped update and documented the evidence.] The lesson was that clear communication and evidence matter as much as deployment status. I have not operated this in a production bank.” Explain how a critical no-patch case would reach a security/risk owner without claiming authority to accept the risk.
+After a personal run, explain the distinction between approval, installation and verification. Show how the queue handles unknown risks, missing rechecks and failed app checks. Report live tests only if completed.
 
 ## M. Conditional future wording and N. extension
 

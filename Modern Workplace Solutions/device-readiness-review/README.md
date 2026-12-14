@@ -1,6 +1,6 @@
 # Device readiness and asset handover with an Apple practice path
 
-Independent synthetic workplace learning tool, not a client system. Source/checks generated and run by Codex; personal reproduction and native integration pending. Python standard library only.
+Independent synthetic workplace learning tool, not a client system. Source/checks generated and run; personal reproduction and native integration pending. Python standard library only.
 
 From this folder: python3 scripts/review.py templates/sample.json
 Then: python3 -m unittest discover -s tests -v

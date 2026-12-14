@@ -10,7 +10,7 @@ The selected public advert describes graduate support for AI, network-related im
 Practise R01 model development, R04 data projects, R05 network-related analysis, R07 testing and R08 technical notes. Exercise Python, analytical reasoning and a repeatable method. This does not establish telecom integration, real network optimisation or cloud deployment.
 
 ## D Evidence gap and ownership
-Existing MSc modelling is academic; automated tests, operations and network context need more evidence. This package provides assisted synthetic practice. The supplied local run is assistant-executed. Bunamin must record an own change, reasoning and unseen failure before claiming personal completion. No candidate capability rating changes.
+Existing MSc modelling is academic; automated tests, operations and network context need more evidence. This package provides guided synthetic practice. The supplied local run is automated. Bunamin must record an own change, reasoning and unseen failure before claiming personal completion. No candidate capability rating changes.
 
 ## E Repeated use and baseline
 A network analyst could repeat a forecast check on each approved data/model change. Whether this exact workflow is valuable to the client is unverified. Measure error and caught failures before discussing value. Use the last training latency as a frozen baseline; do not use future target values. A learned linear model is the smallest useful ML comparison. A language model adds no value to this numerical decision.
@@ -62,10 +62,10 @@ Normal output matches the documented split and coefficients. Drift holds; data c
 Keep main.py, tests, LAB, README, evaluation, source receipt and normal/failure output together. Record your own short demo only after completing it. Use docs/architecture.md to explain the trust boundary. Never publish raw customer data or private application records.
 
 ## L Interview story
-Explain the repeated decision, small synthetic scope, chronological separation, simpler baseline, deliberate failure and evidence. State that actual network integration needs domain review, permitted data, observability and authorised deployment. Describe your own change accurately; do not claim sole authorship of assisted code.
+Explain the repeated decision, small synthetic scope, chronological separation, simpler baseline, deliberate failure and evidence. State that actual network integration needs domain review, permitted data, observability and authorised deployment. Describe your own change accurately; do not claim sole authorship of supplied code.
 
 ## M Conditional wording
-Use only after personal completion is evidenced: Reviewed and modified an AI-assisted Python KPI model, compared a held-out result with a simple baseline and demonstrated rejection of invalid data. Do not use production, telecom deployment or savings wording. The new scenario is excluded from the current CV.
+Use only after personal completion is evidenced: Reviewed and modified a supplied Python KPI model, compared a held-out result with a simple baseline and demonstrated rejection of invalid data. Do not use production, telecom deployment or savings wording. The new scenario is excluded from the current CV.
 
 ## N Next extension
 With permitted data, lock a chronological holdout, choose a baseline suited to operational cycles and evaluate across realistic shifts. Only then consider a reviewed cloud batch job with monitoring and rollback. Azure is an optional learning choice, not an advertised vendor requirement. No tenant creation or paid resource is authorised by this guide.

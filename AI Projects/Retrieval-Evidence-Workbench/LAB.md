@@ -52,13 +52,13 @@ Explain the normal path and one failure to a peer, using the source and results.
 
 ## Acceptance and actual evaluation
 Five behavioural tests pass. Across six fixed cases, unfiltered keyword retrieval scores 4/6 with two unauthorised returns; filtered retrieval scores 6/6 with zero. This is a deterministic fixture result, not an independent generalisation or security assessment. There is no measured LLM improvement.
-The observed run is assistant-executed on 18 October 2026, Python 3.13.13. Source hashes and exact outputs are under evidence/. The manual fault edit, personal rebuild, unseen-case evaluation and any cloud/API extension remain unrun. An initial test invocation from the workspace root failed because the test path was wrong; the correct project-local invocations passed and are the recorded results.
+The observed run is automated on 18 October 2026, Python 3.13.13. Source hashes and exact outputs are under evidence/. The manual fault edit, personal rebuild, unseen-case evaluation and any cloud/API extension remain unrun. An initial test invocation from the workspace root failed because the test path was wrong; the correct project-local invocations passed and are the recorded results.
 
 ## Artefacts and interview story
 Keep main.py, tests, README, LAB, EVALUATION, CHANGELOG, source receipt and output logs together. Make a short screen recording of your own run only after it happens. Architecture is described in docs/architecture.md. Interview story: explain the repeated problem, the baseline, the access/data boundary, one failure, the verification and what production would require. Do not describe generated source as sole personal authorship or the synthetic numbers as customer results.
 
 ## Conditional wording after personal completion
-Use only after your own run/change/check is evidenced: “Implemented and evaluated a local retrieval evidence workbench using synthetic data, documented a baseline comparison and checked a failure path.” Adjust “implemented” to “reviewed and modified an AI-assisted implementation” where that describes your contribution. LinkedIn wording follows the same boundary; no post is authorised by this guide.
+Use only after your own run/change/check is evidenced: “Implemented and evaluated a local retrieval evidence workbench using synthetic data, documented a baseline comparison and checked a failure path.” Adjust “implemented” to “reviewed and modified a supplied implementation” where that describes your contribution. LinkedIn wording follows the same boundary; no post is authorised by this guide.
 
 ## Next extension
 Add embeddings and an LLM behind a replaceable interface, with verified identity before retrieval, cited answers, timeouts and a held-out paraphrase set. Pick a provider and budget first; no paid/API work has been run. Compare answer support, refusals, cost and latency with this baseline. Evaluate attempted instruction injection separately from ordinary retrieval tests.

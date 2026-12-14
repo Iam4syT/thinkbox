@@ -52,13 +52,13 @@ Explain the normal path and one failure to a peer, using the source and results.
 
 ## Acceptance and actual evaluation
 Six behavioural tests pass. Eight training and four held-out rows give slope 2, intercept 3, model RMSE 0 versus baseline 5.4772 target units; gate pass. Adding a target shift of 10 produces model RMSE 10 and gate hold. Perfect fit follows the deliberately linear synthetic data; it predicts no real forecasting accuracy.
-The observed run is assistant-executed on 18 October 2026, Python 3.13.13. Source hashes and exact outputs are under evidence/. The manual fault edit, personal rebuild, unseen-case evaluation and any cloud/API extension remain unrun. An initial test invocation from the workspace root failed because the test path was wrong; the correct project-local invocations passed and are the recorded results.
+The observed run is automated on 18 October 2026, Python 3.13.13. Source hashes and exact outputs are under evidence/. The manual fault edit, personal rebuild, unseen-case evaluation and any cloud/API extension remain unrun. An initial test invocation from the workspace root failed because the test path was wrong; the correct project-local invocations passed and are the recorded results.
 
 ## Artefacts and interview story
 Keep main.py, tests, README, LAB, EVALUATION, CHANGELOG, source receipt and output logs together. Make a short screen recording of your own run only after it happens. Architecture is described in docs/architecture.md. Interview story: explain the repeated problem, the baseline, the access/data boundary, one failure, the verification and what production would require. Do not describe generated source as sole personal authorship or the synthetic numbers as customer results.
 
 ## Conditional wording after personal completion
-Use only after your own run/change/check is evidenced: “Implemented and evaluated a local forecast release gate using synthetic data, documented a baseline comparison and checked a failure path.” Adjust “implemented” to “reviewed and modified an AI-assisted implementation” where that describes your contribution. LinkedIn wording follows the same boundary; no post is authorised by this guide.
+Use only after your own run/change/check is evidenced: “Implemented and evaluated a local forecast release gate using synthetic data, documented a baseline comparison and checked a failure path.” Adjust “implemented” to “reviewed and modified a supplied implementation” where that describes your contribution. LinkedIn wording follows the same boundary; no post is authorised by this guide.
 
 ## Next extension
 Add a real permitted dataset with a locked chronological holdout, training-only preprocessing and an independent baseline. Use scikit-learn pipelines and model/version tracking after pinning versions. Add scheduled batch checks and reviewed rollback; Azure deployment needs a separate approved sandbox and budget, and is unrun.

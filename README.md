@@ -1,13 +1,16 @@
 # Proof of Concept Collection — Modern Workplace, Cloud and Applied AI
 
-This repository is a curated collection of **proof-of-concept prototypes** exploring different ideas.  
+This repository is a curated collection of **proof-of-concept prototypes** exploring different ideas.
 Each project serves as a lightweight demonstration of an idea’s core functionality, built to test feasibility, design direction, or unique features before moving into full-scale development.
 
-Thinkbox is where I explore those questions through code, practical labs, and solution designs. My focus is Modern Workplace, Cloud & Applied AI engineering and consulting.
+Thinkbox explores Modern Workplace, cloud and applied AI engineering through code, practical labs and solution designs.
+
+**Development acknowledgement.** AI coding assistants contributed to design, code, documentation, testing and evaluation across this collection. Automated results do not establish independent completion by the maintainer.
+
 ---
 ## 🚀 Current Projects
 
-These projects show the direction of my work. Their current scope includes simulations and design blueprints; they are not evidence of production deployments.
+These simulations and design blueprints demonstrate feasibility. Production deployment requires separate evidence.
 
 | Project | Problem explored | Current evidence and boundary |
 |---|---|---|
@@ -44,18 +47,18 @@ These projects show the direction of my work. Their current scope includes simul
 ---
 
 ## 📜 License
-This repository is licensed under the **MIT License** – you are free to use, modify, and build upon these concepts, provided proper attribution is given.  
+This repository is licensed under the **MIT License** – you are free to use, modify, and build upon these concepts, provided proper attribution is given.
 *(You may update the license type if you prefer more restrictive terms.)*
 
 ---
 
 ## 🤝 Contributing
-This is primarily an experimental playground, but suggestions, feedback, or pull requests are welcome.  
-If you’d like to collaborate on evolving a proof-of-concept into a production-ready app, feel free to open an issue or contact me.  
+This is primarily an experimental playground, but suggestions, feedback, or pull requests are welcome.
+If you’d like to collaborate on evolving a proof-of-concept into a production-ready app, feel free to open an issue or use the contact details below.
 
 ---
 
 ## 📧 Contact
-Created and maintained by **Bunamin Adams (4syt Integrated Solution)**  
-- 🌐 [think4syt.com](https://think4syt.com)  
+Maintained by **Bunamin Adams (4syT Integrated Solutions)**
+- 🌐 [think4syt.com](https://think4syt.com)
 - ✉️ [bunamin@think4syt.com](mailto:bunamin@think4syt.com)

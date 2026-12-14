@@ -9,7 +9,7 @@ Return only authorised synthetic workplace documents and record the decision wit
 Public workplace-engineering responsibilities include connecting an internal AI assistant to M365 with data-protection controls. That is the researched need; this independent teaching scenario is an inference about a useful small exercise. It does not reproduce an employer platform or assert a commission. Scenario authored 17 October 2026.
 
 ## C Requirement mapping
-Exercises permission reasoning, Python code, logs, negative tests and review of assistant inputs. Relates to assistant/M365 integration, platform improvements and risk judgement.
+Exercises permission reasoning, Python code, logs, negative tests and review of supplied inputs. Relates to assistant/M365 integration, platform improvements and risk judgement.
 
 ## D Gap mapping
 Strengthens project-level software/test reasoning. It does not establish shared-code peer review, live Graph/Okta integration, enterprise authority or independent candidate competence. Bunamin must run it, change it and explain its failures before using personal completed-work wording.

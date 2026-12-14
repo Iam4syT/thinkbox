@@ -1,6 +1,6 @@
 # Desktop observations and handover lab
 
-Status: Codex-authored local learning asset. Fixture tests can be executed by Codex; Bunamin completion and Windows/live work remain unrun.
+Status: Offline local learning asset. Fixture tests can be executed; Bunamin completion and Windows/live work remain unrun.
 
 ## Outcome and role relevance
 

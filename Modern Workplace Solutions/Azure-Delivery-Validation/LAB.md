@@ -1,6 +1,6 @@
 # Lab 2 — Azure deployment validation and operational handover
 ## A. Outcome and honest state
-Build an isolated Azure workload with a private VM, restricted storage and repeatable security/operability evidence. Local checker and fixtures implemented and tested by the assistant; Azure configuration, Bicep deployment and cloud acceptance unrun. This is a small learning environment, not a landing zone or client implementation.
+Build an isolated Azure workload with a private VM, restricted storage and repeatable security/operability evidence. Local checker and fixtures implemented and tested; Azure configuration, Bicep deployment and cloud acceptance unrun. This is a small learning environment, not a landing zone or client implementation.
 ## B. a Microsoft cloud consultancy context
 a Microsoft cloud consultancy publishes Azure migration/modernisation, cost optimisation and resilience consultancy. These are current service offerings; claimed customer improvements are employer statements. Scenario inference: a customer delivery team needs to show a newly built workload is secure, recoverable and supportable. ResearchCo's synthetic file-processing workload is a plausible example, not an a Microsoft cloud consultancy architecture or commissioned project.
 ## C. Job mapping

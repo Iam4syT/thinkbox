@@ -13,7 +13,7 @@ A developer repeats evaluation for every change. A stable baseline and an explic
 ## F Architecture and baseline
 Synthetic rows -> schema/time checks -> first 10 training rows -> fitted linear predictor -> last 6 held-out rows -> overall/group errors -> review or hold plus fingerprint. Groups a/b are arbitrary synthetic cohorts, not demographic attributes. Training-mean predictor is the simpler baseline. The fitted line must beat it; if it does not, retain the simpler model. No system authorises deployment.
 ## G Environment
-Status: locally implemented learning demo. Guides and implementation prepared with AI assistance; the private evidence record separates implementation tests from Bunamin's own execution and explanation. No client work, live system or production outcome. Python 3.11 standard library only; no cloud account, paid API, licence purchase or external dataset. Budget £0 excluding existing device/internet; estimated learner time one focused weekend per lab, not a measured duration. Use only synthetic data. Do not enter personal/client information. Intended for individual learning on an isolated machine.
+Status: locally implemented learning demo. Guides and implementation prepared; the private evidence record separates implementation tests from Bunamin's own execution and explanation. No client work, live system or production outcome. Python 3.11 standard library only; no cloud account, paid API, licence purchase or external dataset. Budget £0 excluding existing device/internet; estimated learner time one focused weekend per lab, not a measured duration. Use only synthetic data. Do not enter personal/client information. Intended for individual learning on an isolated machine.
 
 ## H Implementation and walkthrough
 Step 1 Starting state: terminal open, downloaded model-evaluation folder. Run `python3 --version`, then change into the folder containing demo.py and tests. Run `ls`. Expected Python 3.11 and those files. If missing, correct folder/runtime; no packages need installing. Windows may use `py -3.11` instead of python3. Record the command used.
@@ -34,7 +34,7 @@ Step 8 Record a model card: intended use synthetic illustration; prohibited use 
 
 Step 9 Review normal and shifted outputs together. Expected review versus hold. No deploy action exists. Explain why a human should inspect error reasons, data provenance and affected users before a release. If only the average looks good, check every group before deciding.
 
-Step 10 Save your own code diff, rerun output, environment and explanation. Ask a reviewer to give an unseen group-shift fixture. Expected correct prediction that coefficients stay fixed while held-out errors change. Personal completion requires this execution; supplied assistant output alone is insufficient.
+Step 10 Save your own code diff, rerun output, environment and explanation. Ask a reviewer to give an unseen group-shift fixture. Expected correct prediction that coefficients stay fixed while held-out errors change. Personal completion requires this execution; supplied recorded output alone is insufficient.
 ## I Break/fix
 Duplicate a timestamp: reject ordering; restore strict time order and rerun. Set a feature to NaN: reject non-finite data; restore a number. Make all training features constant: reject zero variance; restore varying data. Shift group b: hold; investigate data/label relationship rather than dropping b. Retain before/after outputs.
 ## J Acceptance

@@ -5,7 +5,7 @@ function Footer() {
         <div className="row">
           <div className="col-md-6">
             <h5>Portfolio</h5>
-            <p>Showcasing my work with the help of AI agents</p>
+            <p>Explore portfolio projects with interactive AI agents</p>
           </div>
           <div className="col-md-6 text-md-end">
             <h5>Connect</h5>

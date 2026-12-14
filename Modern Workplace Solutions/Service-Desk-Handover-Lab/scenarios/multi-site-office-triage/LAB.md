@@ -1,7 +1,7 @@
 # Lab 1 — Clear ticket diagnosis and useful repeat-issue guidance
 
 ## A. Purpose and present status
-Make a fictional support queue easier to investigate and hand over. The offline Python tool and twelve behavioural tests were run by Codex on 11 October 2026. Bunamin has not yet reproduced this exercise. It does not connect to the fictional office or repair a real device.
+Make a fictional support queue easier to investigate and hand over. The offline Python tool and twelve behavioural tests were run on 11 October 2026. Bunamin has not yet reproduced this exercise. It does not connect to the fictional office or repair a real device.
 
 ## B. Fictional learning context
 A fictional office team needs clear support handover and permitted access/device checks. This additional scenario is independent learning, not a report of an employer’s incidents or systems.
@@ -50,16 +50,16 @@ Save your manual note, learner result, handover and knowledge note under evidenc
 Copy sample.json to broken.json. Change OFF-02 users to true, then run python3 solution.py broken.json rejected.json. Expect Invalid users and no new rejected.json. Restore 8 and repeat: expect a valid output. Next duplicate OFF-01’s ID onto OFF-02; expect Duplicate id. Restore its distinct ID and verify success. Finally change OFF-03 security_concern from true to false in a separate copy: its lower priority shows why accurate intake matters. Restore true and verify security review returns. Record the failed inputs and actual errors; never change a real ticket to manufacture an outcome.
 
 ## J. Acceptance checks and limits
-Accept the offline exercise only when the four decisions match your manual baseline, twelve tests pass, security overrides the workaround, ownership/updates remain visible, invalid inputs are refused and the original input is unchanged. A local declared flag is not proof of a customer check. A production system would need real policy, identity controls, retention, audit history, concurrency and approved integration; none is implemented. No live repair, service improvement or learner proficiency is established by Codex’s test run.
+Accept the offline exercise only when the four decisions match your manual baseline, twelve tests pass, security overrides the workaround, ownership/updates remain visible, invalid inputs are refused and the original input is unchanged. A local declared flag is not proof of a customer check. A production system would need real policy, identity controls, retention, audit history, concurrency and approved integration; none is implemented. No live repair, service improvement or learner proficiency is established by the recorded test run.
 
 ## K. Artefacts and cleanup
-Keep source, fixture, test log, result, architecture note, knowledge note and a short case study. A video is optional and unrecorded. Delete only your disposable broken.json, rejected.json and learner-result.json after keeping permitted evidence. Do not remove the supplied evidence or unrelated files. No tenant, licence or cloud resource was created. The public package credits Codex; this private company mapping stays outside it.
+Keep source, fixture, test log, result, architecture note, knowledge note and a short case study. A video is optional and unrecorded. Delete only your disposable broken.json, rejected.json and learner-result.json after keeping permitted evidence. Do not remove the supplied evidence or unrelated files. No tenant, licence or cloud resource was created. The public package includes a development acknowledgement; this private company mapping stays outside it.
 
 ## L. Interview story after personal completion
 Explain the recurring intake/handover need; the constraint that no real system was available; why transparent rules were chosen; what you changed; how a security concern outranked a workaround; the invalid input you diagnosed; how you checked the result; and the intended value of understandable ownership. End with the real limitation and your next policy test. Do not say the fictional office adopted the tool.
 
 ## M. Conditional CV or LinkedIn wording
-Use only after Bunamin completes, changes and can explain the exercise: “Adapted and tested a Codex-assisted offline ticket exercise using fictional cases, with explicit escalation, ownership and repeat-issue checks.” Name the actual contribution. This wording is excluded from today’s CV and letter. A social draft requires personal review and separate publishing permission.
+Use only after Bunamin completes, changes and can explain the exercise: “Adapted and tested a provided offline ticket exercise using fictional cases, with explicit escalation, ownership and repeat-issue checks.” Name the actual contribution. This wording is excluded from today’s CV and letter. A social draft requires personal review and separate publishing permission.
 
 ## N. Optional extension
 Propose a summary assistant only after the baseline works. Use fictional tickets, preserve IDs/unknowns and require analyst review. Compare omitted facts, invented facts and clarity against the manual note on a larger held-out sample. Set a budget before selecting a service. No AI component, API use or measured improvement is part of this run.

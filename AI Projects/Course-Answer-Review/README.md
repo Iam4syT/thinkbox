@@ -4,4 +4,4 @@ An assistant can return a plausible course answer without enough evidence. A fix
 
 A synthetic catalogue and a candidate answer enter a Python review function. Only matching facts from the approved entry pass. Unknown courses and unsupported facts go to a person. No model, personal data or external calls.
 
-Run python3 -B check.py in this folder. See LAB.md for the exercise and EVALUATION.md for scope. Codex implemented and tested this offline demonstration.
+Run python3 -B check.py in this folder. See LAB.md for the exercise and EVALUATION.md for scope. The demonstration was tested offline.

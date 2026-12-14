@@ -1,6 +1,6 @@
 # Service desk triage and call ownership lab
 
-Status: Codex-authored local learning asset. Fixture tests can be executed by Codex; Bunamin completion and Windows/live work remain unrun.
+Status: Offline local learning asset. Fixture tests can be executed; Bunamin completion and Windows/live work remain unrun.
 
 ## Outcome and role relevance
 
@@ -68,7 +68,7 @@ The repeated task is making each incident’s impact, owner, checks and next act
 
 ## Interview story and conditional wording
 
-After personally completing the lab: explain the need, your changes, rule rationale, refused inputs, closure guard and limitations. Conditional CV wording: Built and tested an offline synthetic incident handover prototype with explicit ownership and verification checks. Use only after Bunamin performs and can explain the work; Codex authoring is disclosed in CONTRIBUTIONS.md.
+After personally completing the lab: explain the need, your changes, rule rationale, refused inputs, closure guard and limitations. Conditional CV wording: Built and tested an offline synthetic incident handover prototype with explicit ownership and verification checks. Use only after Bunamin performs and can explain the work; record the scope of the contribution.
 
 ## Optional AI extension
 

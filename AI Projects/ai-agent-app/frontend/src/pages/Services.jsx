@@ -41,7 +41,7 @@ function Services() {
         <div className="md:w-1/3">
           <h1 className="text-3xl font-bold mb-4">Services</h1>
           <p className="text-lg mb-4">
-            Here you can find information about the services I offer. Feel free
+            Here you can find information about available services. Feel free
             to ask BusinessAdvisor for more details about pricing, timelines,
             and project specifics.
           </p>

@@ -208,7 +208,7 @@ function Layout({ children }) {
             <div className="mb-8 md:mb-0">
               <h5 className="text-lg font-semibold mb-2">Portfolio</h5>
               <p className="text-gray-300">
-                Showcasing my work with the help of AI agents
+                Explore portfolio projects with interactive AI agents
               </p>
             </div>
           </div>

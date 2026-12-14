@@ -4,4 +4,4 @@ Two independent, offline Python exercises for reviewing a synthetic access list 
 
 ## Change log
 
-10 December 2026. Added two training scenarios. Codex implemented and ran eight local checks. Independent learner reproduction is pending.
+10 December 2026. Added two training scenarios. Eight local checks ran. Independent learner reproduction is pending.

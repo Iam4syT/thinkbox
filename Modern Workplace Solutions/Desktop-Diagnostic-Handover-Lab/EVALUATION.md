@@ -1,6 +1,6 @@
 # Evaluation
 
-Executed by Codex on 6 October 2026 using bundled Python 3.12.14, macOS, standard library only.
+Executed on 6 October 2026 using bundled Python 3.12.14, macOS, standard library only.
 
 Seven unit test methods passed. Four scenario handovers matched the manual baseline, including clear checks requiring user-task confirmation and unknown observations requiring collection. Invalid boolean and impossible disk percentage were rejected without overwriting prior output.
 

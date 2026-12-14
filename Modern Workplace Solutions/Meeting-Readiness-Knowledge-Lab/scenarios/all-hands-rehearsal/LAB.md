@@ -10,7 +10,7 @@ OpenAI's IT Support Specialist advert includes all-hands technical delivery and 
 clear updates, repeatable processes and AV operations. This is process practice; it cannot prove independent professional delivery.
 
 ## D Gap and personal evidence
-Build on Microsoft software support, case ownership and documentation. Weekly peer training is relevant communication experience, not high-production AV experience. Native room equipment and producer judgement remain untested. Assistant implementation/tests remain separate from candidate practice.
+Build on Microsoft software support, case ownership and documentation. Weekly peer training is relevant communication experience, not high-production AV experience. Native room equipment and producer judgement remain untested. Supplied implementation/tests remain separate from candidate practice.
 
 ## E Recurring value
 A support engineer repeats this workflow before every meeting/event and after equipment changes. It makes missing evidence visible. Reduced incidents/time saved are targets only, with no workplace baseline or measured improvement.

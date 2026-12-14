@@ -1,6 +1,6 @@
 # Three-minute demonstration
 
-1. Explain the recurring operator task and synthetic scope. State assistant provenance and unrun tenant boundaries.
+1. Explain the recurring operator task and synthetic scope. State the source of the evidence and unrun tenant boundaries.
 2. Open `templates/readiness.json`. Point to LAB-05 stale evidence and LAB-04 separate application/connectivity faults.
 3. Run `python3 scripts/readiness.py --output outputs/result.json`. Open the output and show the human next action. No mutation or message sending occurs.
 4. Copy the fixture; change a sync timestamp to older than the fixed clock threshold. Rerun and show that readiness remains unknown.
