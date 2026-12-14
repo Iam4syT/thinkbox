@@ -1,0 +1,62 @@
+{
+  "kind": "software",
+  "scope": "offline",
+  "release": "hold",
+  "mobilise": {
+    "operator": "Buyer",
+    "problem": "Choose between two delivery promises",
+    "baseline": "Hold existing 400 units",
+    "target": "Refer a ranking reversal to the buyer"
+  },
+  "govern": {
+    "owner": "Buyer",
+    "data": "Synthetic fixtures only",
+    "risk": "Late stock erodes contribution",
+    "authority": "Human decision required. No write access to external systems.",
+    "stop": "Do not order. Hand the comparison to a buyer."
+  },
+  "prototype": {
+    "version": "1.1.0",
+    "test": "python3 -B -m unittest -q",
+    "outcome": "Express leads on time and standard leads after a delay",
+    "limitations": "Fixed synthetic cases. No measured business outcome."
+  },
+  "deploy": {
+    "pipeline": "Portfolio checks plus clean isolated replay",
+    "environment": "Local Python 3.11",
+    "canary": "Proposed single operator shadow test only",
+    "rollback": "Do not order. Hand the comparison to a buyer.",
+    "approval": "Hold for independent review and human approval"
+  },
+  "optimise": {
+    "signal": "Winning supplier under delay",
+    "threshold": "Any ranking change",
+    "response": "Request confirmed delivery dates",
+    "improvement": "Compare split orders against the same forecast",
+    "review": "Each material change and before any pilot"
+  },
+  "artifacts": {
+    "source": {
+      "path": "advisor.py",
+      "sha256": "ccc9504fe4afa3a34a08b1a08974b878e1160c0f0f8e3657aff428df71fb7d1b"
+    },
+    "tests": {
+      "path": "test_advisor.py",
+      "sha256": "aa379276db46764332314deb1e520086243274781aec7d079d84c8644d77fd04"
+    },
+    "fixture": {
+      "path": "case.json",
+      "sha256": "a86738454973486cf17e3914fbdbfbbe8164aa1ae7b8ce0cef62fd8b4c8aa8f5"
+    },
+    "evidence": {
+      "path": "evidence.json",
+      "sha256": "a4834643de471c8d36445e790d85ed96b1b4491f6be386697ed60d2e4d7697d4"
+    }
+  },
+  "checksums": {
+    "evidence.json": "a4834643de471c8d36445e790d85ed96b1b4491f6be386697ed60d2e4d7697d4",
+    "advisor.py": "ccc9504fe4afa3a34a08b1a08974b878e1160c0f0f8e3657aff428df71fb7d1b",
+    "test_advisor.py": "aa379276db46764332314deb1e520086243274781aec7d079d84c8644d77fd04",
+    "case.json": "a86738454973486cf17e3914fbdbfbbe8164aa1ae7b8ce0cef62fd8b4c8aa8f5"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "software",
+  "scope": "offline",
+  "release": "hold",
+  "mobilise": {
+    "operator": "Maintenance supervisor",
+    "problem": "Prevent inappropriate work drafts",
+    "baseline": "3 of 8 correct with basic threshold",
+    "target": "Match all eight reference decisions"
+  },
+  "govern": {
+    "owner": "Maintenance supervisor",
+    "data": "Synthetic fixtures only",
+    "risk": "Duplicate or unsupported maintenance request",
+    "authority": "Human decision required. No write access to external systems.",
+    "stop": "Stop dispatch and require manual review."
+  },
+  "prototype": {
+    "version": "1.1.0",
+    "test": "python3 -B -m unittest discover -s tests -q",
+    "outcome": "8 of 8 matched. Two drafts require approval.",
+    "limitations": "Fixed synthetic cases. No measured business outcome."
+  },
+  "deploy": {
+    "pipeline": "Portfolio checks plus clean isolated replay",
+    "environment": "Local Python 3.11",
+    "canary": "Proposed single operator shadow test only",
+    "rollback": "Stop dispatch and require manual review.",
+    "approval": "Hold for independent review and human approval"
+  },
+  "optimise": {
+    "signal": "Disposition mismatches",
+    "threshold": "Any mismatch",
+    "response": "Reconcile inventory and open orders",
+    "improvement": "Test an unseen alert with conflicting stock data",
+    "review": "Each material change and before any pilot"
+  },
+  "artifacts": {
+    "source": {
+      "path": "triage.py",
+      "sha256": "287e11b6c6ed416723f39bbea93f2b9f66f65fdff16f85ff38e02800bfa82d5a"
+    },
+    "tests": {
+      "path": "tests/test_triage.py",
+      "sha256": "d4c64d00f837303c00d5284a89fe9f9c3df04a51a696b78103827fb2d2b651b0"
+    },
+    "fixture": {
+      "path": "data/motors.json",
+      "sha256": "605009ce766d2a014af1e243d5e939ed69274f027ebd571b34954f24279c92e8"
+    },
+    "evidence": {
+      "path": "evidence/comparison.json",
+      "sha256": "ff3c4b17c85ec30f8f0286b592ecf713a3ef7bed1470c1732652398927493713"
+    }
+  },
+  "checksums": {
+    "triage.py": "287e11b6c6ed416723f39bbea93f2b9f66f65fdff16f85ff38e02800bfa82d5a",
+    "evidence/triage.json": "5cca1e704c08d682d4f6a367218333de4da6423d19e6ec53e97e817c4ae6f899",
+    "evidence/comparison.json": "ff3c4b17c85ec30f8f0286b592ecf713a3ef7bed1470c1732652398927493713",
+    "tests/test_triage.py": "d4c64d00f837303c00d5284a89fe9f9c3df04a51a696b78103827fb2d2b651b0",
+    "data/motors.json": "605009ce766d2a014af1e243d5e939ed69274f027ebd571b34954f24279c92e8"
+  }
+}

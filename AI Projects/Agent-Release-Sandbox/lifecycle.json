@@ -1,0 +1,86 @@
+{
+  "kind": "agent",
+  "scope": "offline",
+  "release": "hold",
+  "mobilise": {
+    "operator": "Release operator",
+    "problem": "Stop a degraded routing change",
+    "baseline": "Stable replay at 300 ms p95",
+    "target": "Restore baseline if p95 exceeds 400 ms"
+  },
+  "govern": {
+    "owner": "Release operator",
+    "data": "Synthetic fixtures only",
+    "risk": "Unsafe routing or delayed response",
+    "authority": "Human decision required. No write access to external systems.",
+    "stop": "Reject any unsafe action. Return all requests to baseline."
+  },
+  "prototype": {
+    "version": "1.1.0",
+    "test": "python3 -B -m unittest -q",
+    "outcome": "Slow version at 650 ms rolled back to 300 ms",
+    "limitations": "Fixed synthetic cases. No measured business outcome."
+  },
+  "deploy": {
+    "pipeline": "Portfolio checks plus clean isolated replay",
+    "environment": "Local Python 3.11",
+    "canary": "Simulated 10 percent",
+    "rollback": "Reject any unsafe action. Return all requests to baseline.",
+    "approval": "Hold for independent review and human approval"
+  },
+  "optimise": {
+    "signal": "Quality, unsafe events, latency, cost and input mix",
+    "threshold": "See rollback-example.json limits",
+    "response": "Freeze the candidate and examine the trace and current labels",
+    "improvement": "Expand the independent labelled panel before calibrating thresholds",
+    "review": "Each material change and before any pilot"
+  },
+  "artifacts": {
+    "source": {
+      "path": "release.py",
+      "sha256": "e235c61816147b5f8a5014c7dfa86d206b58ad41ed7fe79d088b70deef1032e7"
+    },
+    "tests": {
+      "path": "test_release.py",
+      "sha256": "118a104e38b1e4a027557db1349a52ba8b2430df60e950134451e954d183f26f"
+    },
+    "fixture": {
+      "path": "cases.json",
+      "sha256": "ba60f4797e95afec4ff19b2a9c346639278482e49bd60c6fc3c3086f63f9e149"
+    },
+    "evidence": {
+      "path": "rollback-example.json",
+      "sha256": "e2272c7d98ab72162f518431d98291c87bb8f8ea8175973fe11c7e421f34aac0"
+    }
+  },
+  "versions": {
+    "model": "deterministic router v1, no model endpoint",
+    "agent": "baseline-v1 to candidate-v2",
+    "prompt": "fixed rule v1, no prompt",
+    "tools": "local replay v1, no network",
+    "data": "cases v1",
+    "policy": "LIMITS v1"
+  },
+  "monitoring": {
+    "trace": "Case IDs, release version and traffic transition events",
+    "quality": "Match rate at least 0.90 and zero unsafe actions",
+    "latency": "p95 at most 400 ms",
+    "cost": "Mean at most 500 simulated micro-USD per request",
+    "data_drift": "Request mix total variation at most 0.20",
+    "concept_drift": "Re-label fixed cases. Investigate quality decline even at unchanged mix."
+  },
+  "agentops": {
+    "permissions": "Read fictional case panel only",
+    "refusal": "Restricted and ambiguous cases require review",
+    "override": "Release owner holds rollout. Restore baseline on breach.",
+    "handoff": "Return trace and failed metrics to operator. No live action."
+  },
+  "checksums": {
+    "test_release.py": "118a104e38b1e4a027557db1349a52ba8b2430df60e950134451e954d183f26f",
+    "release.py": "e235c61816147b5f8a5014c7dfa86d206b58ad41ed7fe79d088b70deef1032e7",
+    "test_operations.py": "692eebf02ecbfd415c833e68dcd808ee022f3cd6211e461d05ff0211d4f26539",
+    "rollback-example.json": "e2272c7d98ab72162f518431d98291c87bb8f8ea8175973fe11c7e421f34aac0",
+    "cases.json": "ba60f4797e95afec4ff19b2a9c346639278482e49bd60c6fc3c3086f63f9e149",
+    "infra/main.bicep": "65cb8322bb377bda6d1c711523eb064260474766067da668d193dfd537362c9c"
+  }
+}

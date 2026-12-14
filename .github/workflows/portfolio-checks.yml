@@ -12,6 +12,19 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check prototype lifecycle and recovery evidence
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 -B scripts/test_lifecycle.py
+          if [[ "$BASE" =~ ^[0-9a-f]{40}$ && ! "$BASE" =~ ^0+$ ]]; then
+            python3 -B scripts/lifecycle.py --base "$BASE"
+          else
+            python3 -B scripts/lifecycle.py
+          fi
       - uses: actions/setup-python@v7.0.0
         with:
           python-version: '3.11'
