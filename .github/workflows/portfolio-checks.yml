@@ -1,14 +1,14 @@
 name: Portfolio checks
 on:
   push:
-    paths: ['AI Projects/**', 'Modern Workplace Solutions/**', 'Software Development/**', 'docs/**', 'scripts/**', 'README.md', 'requirements-ci.txt', '.github/workflows/**']
   pull_request:
-    paths: ['AI Projects/**', 'Modern Workplace Solutions/**', 'Software Development/**', 'docs/**', 'scripts/**', 'README.md', 'requirements-ci.txt', '.github/workflows/**']
+  merge_group:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  python:
+  lifecycle:
+    name: Thinkbox lifecycle
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7.0.1
@@ -17,7 +17,7 @@ jobs:
           persist-credentials: false
       - name: Check prototype lifecycle and recovery evidence
         env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
         run: |
           python3 -B scripts/test_lifecycle.py
           if [[ "$BASE" =~ ^[0-9a-f]{40}$ && ! "$BASE" =~ ^0+$ ]]; then
@@ -25,6 +25,16 @@ jobs:
           else
             python3 -B scripts/lifecycle.py
           fi
+      - run: python3 -B scripts/check_repository.py
+      - name: Replay the three reference labs
+        run: |
+          (cd "AI Projects/Agent-Release-Sandbox" && python3 -B -m unittest -q)
+          (cd "AI Projects/Predictive-Maintenance-Triage" && python3 -B -m unittest discover -s tests -q)
+          (cd "AI Projects/Retail-Shortage-Advisor" && python3 -B -m unittest -q)
+  python:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-python@v7.0.0
         with:
           python-version: '3.11'
@@ -90,3 +100,20 @@ jobs:
       - run: npm run build
       - run: npm run lint
         if: matrix.project == 'AI Projects/ai-agent-app/frontend'
+
+  required:
+    name: Thinkbox release gate
+    if: always()
+    needs: [lifecycle, python, powershell, java, javascript]
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require every portfolio job to succeed
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          results = {k: v['result'] for k,v in json.loads(os.environ['RESULTS']).items()}
+          print(results)
+          sys.exit(0 if len(results) == 5 and all(v == 'success' for v in results.values()) else 1)
+          PY
